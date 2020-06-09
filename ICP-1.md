@@ -17,3 +17,12 @@ View the last lines of merged dataset using Tail command:
 
 Visualization with Hue:
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/bdp/ICP1/Hue%20output.PNG)
+
+Create a new text file and load it into hdfs and appending all three datasets using getmerge command:
+![](https://github.com/SarikaReddyKota/BDP/blob/master/bdp/ICP1/final%20output.PNG)
+
+Now all the three data sets are appended and visualization with Hue:
+![](https://github.com/SarikaReddyKota/BDP/blob/master/bdp/ICP1/hue%20final%20output.PNG)
+
+
+
