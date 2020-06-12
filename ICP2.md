@@ -31,4 +31,16 @@ Hue Visualization:
 
 **Bonus Question**
 
+Determine the prime number in input and print number only once:
+
+1.The Input is loaded in to hdfs
+
+2.Inside the Mapper function the each and every element is passed to the combiner.The combiner combines the inputs incase if it is repeated and the unique value of the key is passed to the reducer.
+
+3.Inside the reducer for every number with help of simple math logic the number is identified whether the number is prime or not.
+Here is the command to run the exported jar file from Eclipse:
+![](https://github.com/SarikaReddyKota/BDP/blob/master/bdp/ICP2/Screenshots/prime_command.PNG)
+
+Hue visualised output is:
+![](https://github.com/SarikaReddyKota/BDP/blob/master/bdp/ICP2/Screenshots/prime_outputN.PNG)
 
