@@ -11,7 +11,7 @@ Intellij; Vm
 2) For Input create a folder caled input and then create 2 files M.txt and N.txt both are matrices of order (2,2).
 3) Now create 3 java classes MatrixMul.java, Map.java and Reduce.java and add the code.
 
-       ## **Mapper Reducer:**
+        **Mapper Reducer:**
       - Here, firstly the map function takes the 2 input matrices as input M,N and it spilts line by line with ',' 
       - Loops through the each value of input matrix M till the second column value of the matrix and sets the output key value and loop repeats until every value and for N matrix.
       - Now the reducer takes the mapper outputs as input and puts the values of M and N into the corresponding Hashmaps
