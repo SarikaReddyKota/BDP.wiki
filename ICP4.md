@@ -89,11 +89,12 @@ select * from moviesnew where genre like '%Drama%' and genre like '%Action%';
 Run the below query to get movies with ratings equal to 5:
 select m.id,r.rating from moviesnew m join ratings r on (m.id=r.id) where r.rating = 5.0;
 
-https://github.com/SarikaReddyKota/BDP/blob/master/ICP4/output_screenshots/movies_3_3.png
-https://github.com/SarikaReddyKota/BDP/blob/master/ICP4/output_screenshots/movies_3_3_2.PNG
+![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP4/output_screenshots/movies_3_3.png)
+![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP4/output_screenshots/movies_3_3_2.PNG)
 
 4)Find top 11 average rated "Action" movies with descending order of rating.
 Run the below query:
+
 select m.title,avg(r.rating) as x from moviesnew m join ratings r on (m.id=r.id) where m.genre like '%Action%' group by m.title order by x desc limit 11;
 
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP4/output_screenshots/5%20avg%20rated%20action%20movies-3-4.PNG)
