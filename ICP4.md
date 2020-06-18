@@ -104,6 +104,7 @@ Run the below query:
 select m.title,avg(r.rating) as x from moviesnew m join ratings r on (m.id=r.id) where m.genre like '%Action%' group by m.title order by x desc limit 11;
 
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP4/output_screenshots/5%20avg%20rated%20action%20movies-3-4.PNG)
+![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP4/output_screenshots/Movie_3_4_2.PNG)
 
 
 
