@@ -29,16 +29,17 @@ Using ORDER BY:
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP4/output_screenshots/Top10distri_1_2.PNG)
 
 3)Find real life 10 distributor name who sold petrol in the least amount.
-Using Order BY:
+
+Using **Order BY**:
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP4/output_screenshots/leastdistributor_1_3.PNG)
 
-using CLUSTER BY:
+using **CLUSTER BY**:
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP4/output_screenshots/clusterby_task1_3.PNG)
 
-using DISTRIBUTE BY:
+using **DISTRIBUTE BY**:
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP4/output_screenshots/distributeby.PNG)
 
-Using SORT BY:
+Using **SORT BY**:
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP4/output_screenshots/sortby_task1_3.PNG)
 
 4)List all distributors who have this difference, along with the year and the difference which they have in that year:
@@ -63,6 +64,8 @@ Now create a table called Olyampics using the below command
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP4/output_screenshots/eachcountry_2_4.PNG)
 
 5)Which country got medals for Shooting, year wise classification?
+
+Run the below query:
 select * from olympicnew where sport='Shooting' order by country group by year;
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP4/output_screenshots/shooting_2_5.PNG)
 
