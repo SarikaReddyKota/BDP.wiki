@@ -45,6 +45,7 @@ Using **SORT BY**:
 4)List all distributors who have this difference, along with the year and the difference which they have in that year:
 
 select distributer_id,year,(vol_IN-vol_OUT) as difference from petrol where (vol_IN-vol_OUT)>500;
+
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP4/output_screenshots/difference_1_4.PNG)
 
 ## **PART-2:**
@@ -66,6 +67,7 @@ Now create a table called Olyampics using the below command
 5)Which country got medals for Shooting, year wise classification?
 
 Run the below query:
+
 select * from olympicnew where sport='Shooting' order by country group by year;
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP4/output_screenshots/shooting_2_5.PNG)
 
@@ -80,6 +82,8 @@ select * from olympicnew where sport='Shooting' order by country group by year;
 
 2)For movies table:–List all movies with genre of movie is “Action” and “Drama”:
 
+Run the below query:
+
 select * from moviesnew where genre like '%Drama%' and genre like '%Action%';
 
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP4/output_screenshots/moviesaction_3_1.PNG)
@@ -87,12 +91,14 @@ select * from moviesnew where genre like '%Drama%' and genre like '%Action%';
 3)For Ratings table:–List movie ids of all movies with rating equal to 5:
 
 Run the below query to get movies with ratings equal to 5:
+
 select m.id,r.rating from moviesnew m join ratings r on (m.id=r.id) where r.rating = 5.0;
 
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP4/output_screenshots/movies_3_3.png)
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP4/output_screenshots/movies_3_3_2.PNG)
 
 4)Find top 11 average rated "Action" movies with descending order of rating.
+
 Run the below query:
 
 select m.title,avg(r.rating) as x from moviesnew m join ratings r on (m.id=r.id) where m.genre like '%Action%' group by m.title order by x desc limit 11;
