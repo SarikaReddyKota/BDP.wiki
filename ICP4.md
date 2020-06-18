@@ -30,7 +30,7 @@ Using ORDER BY:
 
 3)Find real life 10 distributor name who sold petrol in the least amount.
 Using Order BY:
-![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP4/output_screenshots/distributeby_least1_3.PNG)
+![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP4/output_screenshots/leastdistributor_1_3.PNG)
 
 using CLUSTER BY:
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP4/output_screenshots/clusterby_task1_3.PNG)
@@ -64,7 +64,7 @@ Now create a table called Olyampics using the below command
 
 5)Which country got medals for Shooting, year wise classification?
 select * from olympicnew where sport='Shooting' order by country group by year;
-![[](https://github.com/SarikaReddyKota/BDP/blob/master/ICP4/output_screenshots/shooting_2_5.PNG)
+![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP4/output_screenshots/shooting_2_5.PNG)
 
  ## **PART3:**
 
