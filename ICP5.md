@@ -1,7 +1,7 @@
 # **BIG DATA PROGRAMMING**
 
 ## **INTRODUCTION:**
-Use of Sqoop import and export between HDFS and RDBMS.
+Use of Sqoop to import and export between HDFS and RDBMS.
 
 ## **SOFTWARE REQUIRED:**
 Cloudera; sqoop
@@ -144,6 +144,8 @@ Output is:
 iii)For identifying pattern run the below command
 
 select title from moviesnew where title like '%1995%'
+
+Output is:
 
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP5/queries%20and%20Outputs/3_pattern_output.PNG)
 
