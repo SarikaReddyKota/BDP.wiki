@@ -30,6 +30,10 @@ solrctl collection --create music1
 
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP6/Screenshots/music1_collection.PNG)
 
+v) Then go to solr interface and then click on document now copy music dataset data and click on submit document.
+
+![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP6/Screenshots/submitting_doc.PNG)
+
 Performing the following queries on Music dataset:
 
 **Keyword matching:**
