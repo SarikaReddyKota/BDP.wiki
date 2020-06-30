@@ -108,7 +108,7 @@ select capitalfirstletter(lastname) from emp1;
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP7/screenshots/capital_commands.PNG)
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP7/screenshots/bonus_capital.PNG)
 
-## ** 2.Query to find length of lastnames whose lastnames start with J, G or S.**
+## 2.Query to find length of lastnames whose lastnames start with J, G or S.
 
 i) create a user defined function called len using below command:
 
