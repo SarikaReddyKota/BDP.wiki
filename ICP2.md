@@ -1,9 +1,6 @@
- **BIG DATA PROGRAMMING**
-Name: Sarika Reddy Kota
-Class Id: 20
-Team Id:   6
+ # **BIG DATA PROGRAMMING**
 
-  **1.Counting the frequency of words in the given input with MapReduce algorithm**
+**1.Counting the frequency of words in the given input with MapReduce algorithm**
 
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/bdp/ICP2/Screenshots/wordcount_code1.PNG)
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/bdp/ICP2/Screenshots/wordcount_code2.PNG)
