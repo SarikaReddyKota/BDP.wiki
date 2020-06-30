@@ -28,6 +28,10 @@ iv) Now load the csv file data into the emp1 table using below command:
 
 copy emp1 (employee_id,department,lastname,years_with_company,hiredate,jobtitle,salary,managerid) from 'C:\Users\sarik\Downloads\employee_entries (1).csv' with delimiter='|' and HEADER=true;
 
+
+![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP7/screenshots/Keyspace_Table_creation.PNG)
+
+
 v) Check whether the data from csv has been loaded to the table.
 
 select * from emp1;
