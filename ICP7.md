@@ -102,7 +102,7 @@ CREATE FUNCTION IF NOT EXISTS capitalfirstletter (column TEXT)
         ... LANGUAGE javascript AS
         ... $$ column.charAt(0).toUpperCase() + column.slice(1) $$;
 
-## **Query that displays last names with first letter capitalized and all other letters in lowercase **
+## Query that displays last names with first letter capitalized and all other letters in lowercase 
 
 select capitalfirstletter(lastname) from emp1;
 
