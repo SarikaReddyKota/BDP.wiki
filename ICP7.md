@@ -107,3 +107,4 @@ CREATE FUNCTION IF NOT EXISTS capitalfirstletter (column TEXT)
 select capitalfirstletter(lastname) from emp1;
 
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP7/screenshots/capital_commands.PNG)
+![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP7/screenshots/bonus_capital.PNG)
