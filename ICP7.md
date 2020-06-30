@@ -30,7 +30,7 @@ v) Check whether the data from csv has been loaded to the table.
 
 select * from emp1;
 
-**## Question 1:**
+## **Question 1:**
 
 **List the empID,ename,jobtitle,and hiredate of employee from the employee table.**
 
