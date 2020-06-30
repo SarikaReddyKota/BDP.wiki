@@ -74,7 +74,7 @@ select lastname,salary,managerid from emp1 where salary=45000 allow filtering;
 
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP7/screenshots/question_5.PNG)
 
-**BONUS:**
+## **BONUS:**
 
 i) First create a custom index for the column lastname in the table emp1 using below command:
 
