@@ -6,7 +6,7 @@
 
 ## **SOFTWARE REQUIRED:**
 
-Intellij; Spark; Github
+Intellij with scala; Spark; Github
 
 ## **IMPLEMENTATION:**
 
@@ -14,9 +14,9 @@ i) First, Create a new project in intellij and select scala and sbt
 
 ii)Create a new package inside the scala folder 
 
-ii)Now create a new scala class to execute the codes given.
+iii)Now create a new scala class to execute the codes given.
 
-iii)Add the dependencies inside the build.sbt folder
+iv)Add the dependencies inside the build.sbt folder
 
 libraryDependencies ++= Seq(
 
@@ -40,11 +40,11 @@ ii)This code also consists of two transformations namely count() and top().
 
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP8/outputs/count.PNG)
 
-Map Phase Output:
+**Map Phase Output:**
 
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP8/outputs/out2.PNG)
 
-Reduce phase Output:
+**Reduce phase Output:**
 
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP8/outputs/out1.PNG)
 
