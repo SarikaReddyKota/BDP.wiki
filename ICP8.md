@@ -14,11 +14,9 @@ Intellij; Spark; Github
 
 Word count program with implementation of two actions and two transformations.
 
-i)Source folder of ICP 8 contains the file called "WordCount.scala" which has the code for word count as shown in below.
+i)The code consists two actions named "map" and "flatMap" as shown in below.
 
-ii)The code consists two actions named "map" and "flatMap" as shown in below.
-
-iii)This code also consists of two transformations namely count() and top().
+ii)This code also consists of two transformations namely count() and top().
 
 ### **QUESTION 2:**
 
