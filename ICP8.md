@@ -2,7 +2,7 @@
 
 ## **INTRODUCTION:**
 
- Apache spark
+ Word Count and Secondary sort using scala and Apache spark.
 
 ## **SOFTWARE REQUIRED:**
 
@@ -10,11 +10,29 @@ Intellij; Spark; Github
 
 ## **IMPLEMENTATION:**
 
+i) First, Create a new project in intellij and select scala and sbt
+
+ii)Create a new package inside the scala folder 
+
+ii)Now create a new scala class to execute the codes given.
+
+iii)Add the dependencies inside the build.sbt folder
+
+libraryDependencies ++= Seq(
+
+"org.apache.spark" %% "spark-core" % "2.1.0",
+
+"org.apache.spark" %% "spark-sql" % "2.1.0" )
+
+iv) Add run configuration with main class as packagename.objectname and set the program arguments as input output and select the default jdk.
+
 ### **QUESTION 1:**
 
 Word count program with implementation of two actions and two transformations.
 
-i)The code consists two actions named "map" and "flatMap" as shown in below.
+i)First create input folder and give the input.
+
+i)The code consists three actions named "map" and "flatMap" and "Reduce"
 
 ii)This code also consists of two transformations namely count() and top().
 
@@ -22,9 +40,13 @@ ii)This code also consists of two transformations namely count() and top().
 
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP8/outputs/count.PNG)
 
-![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP8/outputs/out1.PNG)
+Map Phase Output:
 
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP8/outputs/out2.PNG)
+
+Reduce phase Output:
+
+![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP8/outputs/out1.PNG)
 
 ### **QUESTION 2:**
 
@@ -34,7 +56,7 @@ i)First split the input dataset with ',' and frame it as a required format using
 
 ii)Now using groupByKey and map values with the temperature and convert it into array then sort it.
 
-iii)Used hash HashPartitioner and made 2 partitions.
+iii)Use hash HashPartitioner as 1 so match the output.
 
 **INPUT:**
 
