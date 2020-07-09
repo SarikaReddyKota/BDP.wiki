@@ -79,6 +79,6 @@ iv)Use hash HashPartitioner as 1 so match the output.
 
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP8/outputs/Sort_output.PNG)
 
+## **VIDEO LINK:**
 
-
-
+https://www.youtube.com/watch?v=BZ_oA9HPvyY
