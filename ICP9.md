@@ -28,6 +28,8 @@ v)Centroids of each cluster is calculated.
 
 **OUTPUT:**
 
+![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP9/Outputs/Kmeans_output.png)
+
 ## **QUESTION 2:**
 
 **2. Merge Sort Algorithm**
@@ -44,6 +46,8 @@ v)After that, a method with the name "merge" will be called where it checks for 
 
 **OUTPUT:**
 
+![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP9/Outputs/mergesort_output.png)
+
 ## **QUESTION 3:**
 
 **3. DepthFirst Search**
@@ -58,5 +62,7 @@ iv)The same DFS0 will be called(recursive function) for all the vertex and get t
 
 v)Finally the method output will be reversed which is the required output.
 
-**OUTPUT**
+**OUTPUT:**
+
+![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP9/Outputs/DFS_OUtput.png)
 
