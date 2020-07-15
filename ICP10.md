@@ -2,6 +2,8 @@
 
 ## **INTRODUCTION:**
 
+Data Frame and SQL
+
 ## **SOFTWARE REQUIRED:**
 
 Pycharm;
@@ -16,7 +18,7 @@ Github
 
 ## **QUESTION 1:**
 
-Import the dataset and create data frames directly on import.
+**Import the dataset and create data frames directly on import.**
 
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP10/Outputs/part1_question1.PNG)
 
@@ -28,7 +30,7 @@ Now Save data to the file 'Spark_survey1'.
 
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP10/Outputs/part1_question2.PNG)
 
-**## QUESTION 3:**
+## **QUESTION 3:**
 
 **Check for Duplicate records in the dataset.**
 
@@ -68,7 +70,7 @@ Select the people both from the male and female tables joined by country
 
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP10/Outputs/part2_question1_join.PNG)
 
-**Aggregate Function **
+**Aggregate Function**
 
 Calculate the sum of ages of all the people in the dataframe
 
