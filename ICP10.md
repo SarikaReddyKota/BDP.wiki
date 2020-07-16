@@ -92,8 +92,6 @@ Selecting the people both from the male and female tables joined by state
 
 Identifying the 13 rows of the dataframe using limit to 13 then displaying the first row data in reverse order.
 
-Actual 13 th row in the csv file.
-
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP10/Outputs/part2_question2.PNG)
 
 
