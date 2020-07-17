@@ -76,7 +76,9 @@ So the output after streaming by taking random from logs:
 
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP11/Outputs/wordletterfrequency.PNG)
 
+## **VIDEO LINK:**
 
+https://www.youtube.com/watch?v=kBx_IHvRzKc
 
 
 
