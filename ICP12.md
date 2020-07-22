@@ -66,7 +66,7 @@ Here the vertices are created from the station dataset and edges from the trips 
 
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP12/Outputs/8.PNG)
 
-1[](https://github.com/SarikaReddyKota/BDP/blob/master/ICP12/Outputs/9.PNG)
+![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP12/Outputs/9.PNG)
 
 ### **9.Vertex in-Degree and 10.Vertex out-Degree**
 
@@ -78,7 +78,7 @@ Here we are getting the in and out degrees and we are ordering them by descendin
 
 ### **11.Apply the motif findings**
 
-1[](https://github.com/SarikaReddyKota/BDP/blob/master/ICP12/Outputs/Q11C.PNG)
+![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP12/Outputs/Q11C.PNG)
 
 In this code we are finding the motif as we are writing the pattern for the subgraph we haven taken as the product of a goes to product and vice versa. We are displaying the possibilities here.
 
