@@ -128,3 +128,7 @@ This is the code to retrieve all the data which has trip duration greater than 6
 
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP12/Outputs/Bonus5Output.PNG)
 
+## **VIDEO LINK:**
+
+https://www.youtube.com/watch?v=JRuVPFhlPbs
+
