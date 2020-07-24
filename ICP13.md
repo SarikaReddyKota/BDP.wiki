@@ -76,9 +76,13 @@ Identifies important vertices on the graph based on connections
 
 ### 1.Apply Label Propagation Algorithm
 
+The label propagation algorithm assigns labels to previously unlabeled nodes in a graph at the start of the algorithm and updates their state at every super step.
+
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP13/Outputs/10.PNG)
 
 ### 2.Apply BFS algorithm
+
+Search from Japan Town to MLK library
 
 ![](https://github.com/SarikaReddyKota/BDP/blob/master/ICP13/Outputs/12.PNG)
 
