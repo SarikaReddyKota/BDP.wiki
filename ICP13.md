@@ -8,7 +8,11 @@ Graph Frames and GraphXAlgorithms
 
 Jupyter Notebook;
 
-Github;
+python3;
+
+pyspark;
+
+Github
 
 ## **IMPLEMENTATION:**
 
